@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "adaptive_chunk_render",
+  "version": "${version}",
+  "name": "Adaptive Chunk Render",
+  "description": "Frame-time stabilization, chunk update throttling, entity LOD and a built-in A/B benchmark.",
+  "authors": ["Adaptive Chunk Render"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["acr.AcrMod"] },
+  "mixins": ["acr.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "sodium": "*" }
+}
